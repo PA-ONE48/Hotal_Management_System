@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hotel Booking Website
 
 A modern hotel booking website built with HTML, Tailwind CSS, JavaScript, and PHP.
@@ -48,3 +49,6 @@ hotel_management/
 - JavaScript (ES6+)
 - PHP 7.4+
 - MySQL 
+=======
+# Hotal_Management_System
+>>>>>>> c2b95e7ab37c0eb31023fb89b5179d7c6948b7bd
